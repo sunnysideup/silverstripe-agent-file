@@ -29,10 +29,6 @@
   },
   "minimum-stability": "dev",
   "prefer-stable": true,
-  "bin": [
-    "bin/sake-npm-build-agent-file.sh",
-    "bin/sake-npm-watch-agent-file.sh"
-  ],
   "authors": [
     {
       "name": "Nicolaas Thiemen Francken",
